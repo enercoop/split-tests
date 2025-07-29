@@ -89,7 +89,7 @@ jobs:
       - name: 'Save test timings for job ${{strategy.job-index }}'
         uses: enercoop/split-tests/save-job-test-timings@v1
         with:
-          workflow: ${{ github.job }}
+          workflow: 'tests'
           job-index: ${{ strategy.job-index }}
           pattern: 'tmp/*.junit.xml'
 
