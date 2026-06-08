@@ -38,7 +38,7 @@ runs:
     - name: Install the split_tests binary
       shell: bash
       run: |
-        curl --no-progress-meter -L https://github.com/leonid-shevtsov/split_tests/releases/download/v0.4.0/split_tests.linux.gz | gunzip -c > split_tests
+        curl --no-progress-meter -L https://github.com/leonid-shevtsov/split_tests/releases/download/v0.5.0/split_tests.linux.gz | gunzip -c > split_tests
         chmod +x split_tests
 
     - name: Split the test files
