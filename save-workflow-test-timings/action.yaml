@@ -16,7 +16,7 @@ runs:
   using: composite
   steps:
     - name: Collect test reports artifacts from all split jobs
-      uses: actions/download-artifact@v4
+      uses: actions/download-artifact@v8
       with:
         path: tmp
         pattern: artifact-test-report-${{ inputs.workflow }}-* # retrieve artifacts from several jobs in a single pass
