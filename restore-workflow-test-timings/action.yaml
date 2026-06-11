@@ -12,7 +12,7 @@ runs:
   using: composite
   steps:
     - name: Restore timing reports of a previous run from the cache
-      uses: actions/cache/restore@v4
+      uses: actions/cache/restore@v5
       with:
         path: ${{ inputs.pattern }}
         key: test-reports-${{ github.ref }}-${{ github.sha }}-${{ github.run_id }}
