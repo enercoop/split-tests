@@ -23,7 +23,7 @@ runs:
         merge-multiple: true
 
     - name: Save all collected test reports to the cache
-      uses: actions/cache/save@v4
+      uses: actions/cache/save@v5
       with:
         path: ${{ inputs.pattern }}
         key: test-reports-${{ github.ref }}-${{ github.sha }}-${{ github.run_id }}
